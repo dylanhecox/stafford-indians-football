@@ -1325,8 +1325,8 @@ game_id,season,date,team,opponent,home_away,points_for,points_against,total_yard
 1961_10_06_JamesMonroe,1961,10/6/1961,James Monroe,Stafford,Home,12,0,290,52,238,55,6,49
 1961_10_13_Spotsylvania,1961,10/13/1961,Stafford,Spotsylvania,Away,7,28,255,82,173,329,0,329
 1961_10_13_Spotsylvania,1961,10/13/1961,Spotsylvania,Stafford,Home,28,7,329,0,329,255,82,173
-1961_10_20_Warren,1961,10/20/1961,Stafford,Warren,Away,0,0,,,,,,
-1961_10_20_Warren,1961,10/20/1961,Warren,Stafford,Home,0,0,,,,,,
+1961_10_20_WarrenCounty,1961,10/20/1961,Stafford,Warren County,Away,0,0,,,,,,
+1961_10_20_WarrenCounty,1961,10/20/1961,Warren County,Stafford,Home,0,0,,,,,,
 1961_10_27_Orange,1961,10/27/1961,Stafford,Orange,Home,13,39,184,110,74,340,64,276
 1961_10_27_Orange,1961,10/27/1961,Orange,Stafford,Away,39,13,340,64,276,184,110,74
 1961_11_03_Culpeper,1961,11/3/1961,Stafford,Culpeper,Home,13,0,250,55,195,147,45,102
@@ -1351,8 +1351,8 @@ game_id,season,date,team,opponent,home_away,points_for,points_against,total_yard
 1960_11_04_Culpeper,1960,11/4/1960,Culpeper,Stafford,Home,6,19,115,0,115,295,33,262
 1960_11_12_Albemarle,1960,11/12/1960,Stafford,Albemarle,Home,21,20,351,115,236,190,41,149
 1960_11_12_Albemarle,1960,11/12/1960,Albemarle,Stafford,Away,20,21,190,41,149,351,115,236
-1960_11_18_Warren,1960,11/18/1960,Stafford,Warren,Home,51,6,574,139,435,153,32,121
-1960_11_18_Warren,1960,11/18/1960,Warren,Stafford,Away,6,51,153,32,121,574,139,435
+1960_11_18_WarrenCounty,1960,11/18/1960,Stafford,Warren County,Home,51,6,574,139,435,153,32,121
+1960_11_18_WarrenCounty,1960,11/18/1960,Warren County,Stafford,Away,6,51,153,32,121,574,139,435
 1959_09_11_JamesMonroe,1959,9/11/1959,Stafford,James Monroe,Away,0,25,122,45,77,337,131,206
 1959_09_11_JamesMonroe,1959,9/11/1959,James Monroe,Stafford,Home,25,0,337,131,206,122,45,77
 1959_09_18_Orange,1959,9/18/1959,Stafford,Orange,Home,7,27,119,1,118,222,113,109

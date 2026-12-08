@@ -345,7 +345,7 @@ game_id,season,date,opponent,home_away,player,player_id,stat_category,stat_name,
 1955_10_13_Spotsylvania,1955,10/13/1955,Spotsylvania,Home,Larry Patton,pattonlarry,Passing,Attempts,1
 1955_10_13_Spotsylvania,1955,10/13/1955,Spotsylvania,Home,Larry Patton,pattonlarry,Passing,PassYards,0
 1955_10_13_Spotsylvania,1955,10/13/1955,Spotsylvania,Home,Larry Patton,pattonlarry,Passing,PassTD,0
-1955_10_13_Spotsylvania,1955,10/13/1955,Spotsylvania,Home,Larry Patton,pattonlarry,Passing,Interceptions,0
+1955_10_13_Spotsylvania,1955,10/13/1955,Spotsylvania,Home,Larry Patton,pattonlarry,Passing,Interceptions,1
 1955_10_13_Spotsylvania,1955,10/13/1955,Spotsylvania,Home,Larry Patton,pattonlarry,Rushing,RushAtt,3
 1955_10_13_Spotsylvania,1955,10/13/1955,Spotsylvania,Home,Larry Patton,pattonlarry,Rushing,RushYds,72
 1955_10_13_Spotsylvania,1955,10/13/1955,Spotsylvania,Home,Larry Patton,pattonlarry,Rushing,RushTD,1
@@ -984,30 +984,30 @@ game_id,season,date,opponent,home_away,player,player_id,stat_category,stat_name,
 1960_11_12_Albemarle,1960,11/12/1960,Albemarle,Home,Larry Conyers,conyerslarry,Receiving,Receptions,4
 1960_11_12_Albemarle,1960,11/12/1960,Albemarle,Home,Larry Conyers,conyerslarry,Receiving,RecYards,115
 1960_11_12_Albemarle,1960,11/12/1960,Albemarle,Home,Larry Conyers,conyerslarry,Receiving,RecTD,2
-1960_11_18_Warren,1960,11/18/1960,Warren,Home,Durward Matherly,matherlydurward,Passing,Completions,4
-1960_11_18_Warren,1960,11/18/1960,Warren,Home,Durward Matherly,matherlydurward,Passing,Attempts,12
-1960_11_18_Warren,1960,11/18/1960,Warren,Home,Durward Matherly,matherlydurward,Passing,PassYards,139
-1960_11_18_Warren,1960,11/18/1960,Warren,Home,Durward Matherly,matherlydurward,Passing,PassTD,2
-1960_11_18_Warren,1960,11/18/1960,Warren,Home,Durward Matherly,matherlydurward,Passing,Interceptions,0
-1960_11_18_Warren,1960,11/18/1960,Warren,Home,Ed Resio,resioed,Rushing,RushAtt,16
-1960_11_18_Warren,1960,11/18/1960,Warren,Home,Ed Resio,resioed,Rushing,RushYds,177
-1960_11_18_Warren,1960,11/18/1960,Warren,Home,Ed Resio,resioed,Rushing,RushTD,3
-1960_11_18_Warren,1960,11/18/1960,Warren,Home,Don Dixon,dixondon,Rushing,RushAtt,3
-1960_11_18_Warren,1960,11/18/1960,Warren,Home,Don Dixon,dixondon,Rushing,RushYds,92
-1960_11_18_Warren,1960,11/18/1960,Warren,Home,Don Dixon,dixondon,Rushing,RushTD,1
-1960_11_18_Warren,1960,11/18/1960,Warren,Home,Durward Matherly,matherlydurward,Rushing,RushAtt,2
-1960_11_18_Warren,1960,11/18/1960,Warren,Home,Durward Matherly,matherlydurward,Rushing,RushYds,30
-1960_11_18_Warren,1960,11/18/1960,Warren,Home,Durward Matherly,matherlydurward,Rushing,RushTD,1
-1960_11_18_Warren,1960,11/18/1960,Warren,Home,Sam Self,selfsam,Rushing,RushAtt,3
-1960_11_18_Warren,1960,11/18/1960,Warren,Home,Sam Self,selfsam,Rushing,RushYds,54
-1960_11_18_Warren,1960,11/18/1960,Warren,Home,Sam Self,selfsam,Rushing,RushTD,1
-1960_11_18_Warren,1960,11/18/1960,Warren,Home,Mitchell Cropp,croppmitchell,Rushing,RushAtt,1
-1960_11_18_Warren,1960,11/18/1960,Warren,Home,Mitchell Cropp,croppmitchell,Rushing,RushYds,16
-1960_11_18_Warren,1960,11/18/1960,Warren,Home,Larry Conyers,conyerslarry,Receiving,Receptions,3
-1960_11_18_Warren,1960,11/18/1960,Warren,Home,Larry Conyers,conyerslarry,Receiving,RecYards,114
-1960_11_18_Warren,1960,11/18/1960,Warren,Home,Larry Conyers,conyerslarry,Receiving,RecTD,2
-1960_11_18_Warren,1960,11/18/1960,Warren,Home,Boyd Blevins,blevinsboyd,Receiving,Receptions,1
-1960_11_18_Warren,1960,11/18/1960,Warren,Home,Boyd Blevins,blevinsboyd,Receiving,RecYards,25
+1960_11_18_WarrenCounty,1960,11/18/1960,Warren County,Home,Durward Matherly,matherlydurward,Passing,Completions,4
+1960_11_18_WarrenCounty,1960,11/18/1960,Warren County,Home,Durward Matherly,matherlydurward,Passing,Attempts,12
+1960_11_18_WarrenCounty,1960,11/18/1960,Warren County,Home,Durward Matherly,matherlydurward,Passing,PassYards,139
+1960_11_18_WarrenCounty,1960,11/18/1960,Warren County,Home,Durward Matherly,matherlydurward,Passing,PassTD,2
+1960_11_18_WarrenCounty,1960,11/18/1960,Warren County,Home,Durward Matherly,matherlydurward,Passing,Interceptions,0
+1960_11_18_WarrenCounty,1960,11/18/1960,Warren County,Home,Ed Resio,resioed,Rushing,RushAtt,16
+1960_11_18_WarrenCounty,1960,11/18/1960,Warren County,Home,Ed Resio,resioed,Rushing,RushYds,177
+1960_11_18_WarrenCounty,1960,11/18/1960,Warren County,Home,Ed Resio,resioed,Rushing,RushTD,3
+1960_11_18_WarrenCounty,1960,11/18/1960,Warren County,Home,Don Dixon,dixondon,Rushing,RushAtt,3
+1960_11_18_WarrenCounty,1960,11/18/1960,Warren County,Home,Don Dixon,dixondon,Rushing,RushYds,92
+1960_11_18_WarrenCounty,1960,11/18/1960,Warren County,Home,Don Dixon,dixondon,Rushing,RushTD,1
+1960_11_18_WarrenCounty,1960,11/18/1960,Warren County,Home,Durward Matherly,matherlydurward,Rushing,RushAtt,2
+1960_11_18_WarrenCounty,1960,11/18/1960,Warren County,Home,Durward Matherly,matherlydurward,Rushing,RushYds,30
+1960_11_18_WarrenCounty,1960,11/18/1960,Warren County,Home,Durward Matherly,matherlydurward,Rushing,RushTD,1
+1960_11_18_WarrenCounty,1960,11/18/1960,Warren County,Home,Sam Self,selfsam,Rushing,RushAtt,3
+1960_11_18_WarrenCounty,1960,11/18/1960,Warren County,Home,Sam Self,selfsam,Rushing,RushYds,54
+1960_11_18_WarrenCounty,1960,11/18/1960,Warren County,Home,Sam Self,selfsam,Rushing,RushTD,1
+1960_11_18_WarrenCounty,1960,11/18/1960,Warren County,Home,Mitchell Cropp,croppmitchell,Rushing,RushAtt,1
+1960_11_18_WarrenCounty,1960,11/18/1960,Warren County,Home,Mitchell Cropp,croppmitchell,Rushing,RushYds,16
+1960_11_18_WarrenCounty,1960,11/18/1960,Warren County,Home,Larry Conyers,conyerslarry,Receiving,Receptions,3
+1960_11_18_WarrenCounty,1960,11/18/1960,Warren County,Home,Larry Conyers,conyerslarry,Receiving,RecYards,114
+1960_11_18_WarrenCounty,1960,11/18/1960,Warren County,Home,Larry Conyers,conyerslarry,Receiving,RecTD,2
+1960_11_18_WarrenCounty,1960,11/18/1960,Warren County,Home,Boyd Blevins,blevinsboyd,Receiving,Receptions,1
+1960_11_18_WarrenCounty,1960,11/18/1960,Warren County,Home,Boyd Blevins,blevinsboyd,Receiving,RecYards,25
 1961_09_15_Varina,1961,9/15/1961,Varina,Away,Chip Long,longchip,Passing,Completions,2
 1961_09_15_Varina,1961,9/15/1961,Varina,Away,Chip Long,longchip,Passing,Attempts,4
 1961_09_15_Varina,1961,9/15/1961,Varina,Away,Chip Long,longchip,Passing,PassYards,9

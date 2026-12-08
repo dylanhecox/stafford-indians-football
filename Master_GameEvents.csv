@@ -1,5 +1,5 @@
 game_id,season,date,opponent,event_type,scoring_player,scoring_player_id,passing_player,passing_player_id,yards,description
-1952_11_14_ThomasDale,1952,11/14/1952,Thomas Dale,fumble_return_td,Buck Jett,jettbuck,,,30,30-yard fumble return TD
+1952_11_14_ThomasDale,1952,11/14/1952,Thomas Dale,fumble_return_td,Snowden Jett,jettsnowden,,,30,30-yard fumble return TD
 1953_09_18_Varina,1953,9/18/1953,Varina,interception_return_td,Don Ballard,ballarddon,,,35,35-yard interception return TD
 1953_09_18_Varina,1953,9/18/1953,Varina,one_pt_rush,Lawrence Fulford,fulfordlawrence,,,,1-point PAT
 1954_11_11_Louisa,1954,11/11/1954,Louisa,one_pt_pass,David Meade,meadedavid,James Patton,pattonjames,,1-point PAT
@@ -51,9 +51,9 @@ game_id,season,date,opponent,event_type,scoring_player,scoring_player_id,passing
 1960_11_12_Albemarle,1960,11/12/1960,Albemarle,one_pt_rush,Ed Resio,resioed,,,,1-point PAT
 1960_11_12_Albemarle,1960,11/12/1960,Albemarle,one_pt_rush,Ed Resio,resioed,,,,1-point PAT
 1960_11_12_Albemarle,1960,11/12/1960,Albemarle,one_pt_rush,Ed Resio,resioed,,,,1-point PAT
-1960_11_18_Warren,1960,11/18/1960,Warren,one_pt_rush,Ed Resio,resioed,,,,1-point PAT
-1960_11_18_Warren,1960,11/18/1960,Warren,one_pt_rush,Ed Resio,resioed,,,,1-point PAT
-1960_11_18_Warren,1960,11/18/1960,Warren,one_pt_rush,Mitchell Cropp,croppmitchell,,,,1-point PAT
+1960_11_18_WarrenCounty,1960,11/18/1960,Warren County,one_pt_rush,Ed Resio,resioed,,,,1-point PAT
+1960_11_18_WarrenCounty,1960,11/18/1960,Warren County,one_pt_rush,Ed Resio,resioed,,,,1-point PAT
+1960_11_18_WarrenCounty,1960,11/18/1960,Warren County,one_pt_rush,Mitchell Cropp,croppmitchell,,,,1-point PAT
 1961_10_13_Spotsylvania,1961,10/13/1961,Spotsylvania,one_pt_rush,Jim Scott,scottjim,,,,1-point PAT
 1961_10_27_Orange,1961,10/27/1961,Orange,one_pt_rush,Keith Roberson,robersonkeith,,,,1-point PAT
 1961_11_03_Culpeper,1961,11/3/1961,Culpeper,one_pt_rush,Keith Roberson,robersonkeith,,,,1-point PAT
